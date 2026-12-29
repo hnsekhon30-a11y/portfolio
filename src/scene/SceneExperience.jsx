@@ -24,12 +24,12 @@ function Character() {
       : window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight)
     const mobile = state.size.width < 700
     const keyframes = [
-      { p: 0, x: mobile ? 0.15 : 1.5, y: -0.12, z: 6.8, tx: mobile ? 0 : 0.85, ty: 1.05 },
-      { p: 0.18, x: mobile ? 0.1 : 1.65, y: 0.05, z: 6.3, tx: 0.7, ty: 1.1 },
-      { p: 0.36, x: mobile ? -0.15 : 2.05, y: 0.1, z: 6.6, tx: 1.05, ty: 1.05 },
-      { p: 0.56, x: mobile ? 0.2 : -1.45, y: 0.15, z: 7.2, tx: -0.75, ty: 1.05 },
-      { p: 0.76, x: mobile ? 0.1 : 1.25, y: -0.05, z: 6.5, tx: 0.7, ty: 1.0 },
-      { p: 1, x: mobile ? 0 : 0.65, y: 0.05, z: 6.2, tx: 0.25, ty: 1.1 },
+      { p: 0, x: mobile ? 0 : 0.6, y: 0.05, z: 6.8, tx: mobile ? 0 : -0.5, ty: 0.25 },
+      { p: 0.18, x: mobile ? 0.05 : 0.85, y: 0.12, z: 6.3, tx: mobile ? 0 : -0.45, ty: 0.25 },
+      { p: 0.36, x: mobile ? -0.05 : 1.15, y: 0.1, z: 6.6, tx: mobile ? 0 : -0.35, ty: 0.25 },
+      { p: 0.56, x: mobile ? 0.1 : -0.6, y: 0.1, z: 7.2, tx: mobile ? 0 : 0.1, ty: 0.2 },
+      { p: 0.76, x: mobile ? 0 : 0.5, y: 0.0, z: 6.5, tx: mobile ? 0 : -0.4, ty: 0.2 },
+      { p: 1, x: mobile ? 0 : 0.3, y: 0.05, z: 6.2, tx: mobile ? 0 : -0.5, ty: 0.25 },
     ]
     let a = keyframes[0], b = keyframes[keyframes.length - 1]
     for (let i = 0; i < keyframes.length - 1; i++) {
