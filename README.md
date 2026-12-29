@@ -1,73 +1,50 @@
 # Noor's Digital World
 
-A personal, character-driven portfolio for Noor (AI Data Analyst), guided by
-the 3D mascot **Gil**. Built with React, Vite, Tailwind CSS and Framer Motion.
+A character-led personal portfolio for Noor, focused on AI, data analytics, business intelligence and creative technology.
 
-## Run it
+Built with React, Vite, Tailwind CSS, Framer Motion and React Three Fiber.
+
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Build for production:
+Production build:
 
 ```bash
 npm run build
+npm run preview
 ```
 
-Deploys to Vercel with zero config — just import the repo (framework preset:
-Vite).
+## The 3D character
 
-## Gil, the mascot
+The portfolio uses the Meshy GLB character at `public/gil.glb`. The file in this repository has been byte-for-byte verified against the GLB uploaded for this portfolio.
 
-Gil is rendered as a real 3D model (`public/gil.glb`) using Google's
-`<model-viewer>` web component (loaded via CDN script tag in `index.html`,
-so there's nothing to install for it). It appears in the hero, the About
-card and the Contact section, auto-rotating gently. This keeps Gil exactly
-as you generated him — nothing was redrawn or redesigned.
+The character is a static mesh (no skeletal rig or animation clips). The persistent Three.js scene therefore animates the camera and character group subtly without attempting unsupported facial or limb animation.
 
-**One thing to fix before you ship:** `gil.glb` is ~26 MB, which is too
-heavy for a fast first load. Before deploying, compress it — the easiest
-path is re-exporting at a lower resolution/texture size from Meshy, or
-running it through [gltf.report](https://gltf.report) or `gltf-transform`
-(`npx @gltf-transform/cli optimize public/gil.glb public/gil.glb`) to apply
-Draco compression and shrink textures. Aim for well under 5 MB.
+The character is loaded once in `src/scene/SceneExperience.jsx`. Scroll progress moves the camera through a sequence of cinematic viewpoints. The model is normalized to a consistent height at runtime.
 
-## What to edit
+## Content editing
 
-Everything content-related lives in `src/data/`, so you can restyle or
-rewrite without touching components:
+All portfolio content is data-driven:
 
-- `content.js` — name, bio, hero copy, stats, education, socials, sticker labels
-- `skills.js` — skill categories + the hover reaction copy
-- `experience.js` — timeline entries
-- `projects.js` — project cards + full detail-overlay content
+- `src/data/content.js` — profile, About copy, education, certifications and social links.
+- `src/data/skills.js` — skill categories and descriptions.
+- `src/data/experience.js` — work timeline.
+- `src/data/projects.js` — project cards and case-study content.
 
-Replace `public/resume.pdf` with your real resume (a placeholder PDF is
-included so the "View / Download resume" buttons work out of the box).
+Replace `public/resume.pdf` with the latest resume before publishing.
 
-## Structure
+## Deployment
 
-```
-src/
-  components/   Navbar, Hero, GilModel, CustomCursor, About, Skills,
-                Experience, Projects, ProjectModal, HowIThink, Resume,
-                Contact, Footer, FloatingSticker, Section, Loader
-  data/         all editable copy/content
-  hooks/        useReducedMotion
-public/
-  gil.glb       Gil, the 3D mascot
-  resume.pdf    placeholder — replace with the real one
-```
+Import this repository into Vercel and select Vite. The project does not require environment variables for the current frontend-only experience.
 
 ## Notes
 
-- Custom cursor auto-disables on touch devices.
-- `prefers-reduced-motion` is respected globally (`src/index.css`).
-- The design intentionally skips a top navbar in favor of a floating pill
-  nav on desktop and a full-screen slide menu on mobile.
-- This build was authored without a live npm/browser preview available in
-  this environment — run `npm install && npm run dev` locally (or in
-  CodeSandbox/StackBlitz) to check it visually before deploying, and open
-  an issue-style note back to me if anything needs adjusting.
+- The 3D character is rendered in a persistent fixed Canvas.
+- The camera responds to overall page scroll progress.
+- The character GLB is approximately 26 MB; optimize/compress it before production if load performance needs improvement.
+- The model has no rig or animation clips; eye tracking and independent gestures require a separately rigged asset.
+- Reduced-motion preferences are respected in CSS. Consider lowering the 3D scene quality further for low-end mobile devices.
