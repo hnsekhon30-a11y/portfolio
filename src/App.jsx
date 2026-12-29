@@ -11,7 +11,7 @@ import HowIThink from './components/HowIThink.jsx'
 import Resume from './components/Resume.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
-import SceneExperience from './scene/SceneExperience.jsx'
+import SceneExperience from './scene/scene-experience.jsx'
 
 export default function App() {
   const [loaded, setLoaded] = useState(false)
