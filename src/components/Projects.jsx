@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowUpRight, BarChart3, Palette, Workflow, Flower2, Factory, Film, House, Sparkles } from 'lucide-react'
+import { ArrowUpRight, BarChart3, Palette, Workflow, Flower2, Factory, Film, House, Sparkles, Mail, Route, BriefcaseBusiness, Shirt, HeartPulse, Gamepad2, Stethoscope } from 'lucide-react'
 import Section from './Section.jsx'
 import ProjectModal from './ProjectModal.jsx'
 import { projects } from '../data/projects.js'
@@ -14,6 +14,15 @@ const ART = {
   'manifestation-garden': Flower2,
   'netflix-analysis': Film,
   'housing-prediction': House,
+  'little-lore': HeartPulse,
+  'little-letters': Mail,
+  runroute: Route,
+  careerpilot: BriefcaseBusiness,
+  'threads-style': Shirt,
+  'mood-mind': HeartPulse,
+  'aajao-kheliye': Gamepad2,
+  'no-show-reducer': Stethoscope,
+  'julius-analysis-dashboard': BarChart3,
 }
 
 export default function Projects() {
