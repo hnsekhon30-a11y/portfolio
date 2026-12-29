@@ -1,48 +1,32 @@
-// Edit this file to update your name, bio, and top-level positioning copy.
+// Edit this file to update the portfolio's identity and contact details.
 export const profile = {
   name: 'Noor',
-  fullName: 'Harnoorpreet Kaur Sekhon',
-  role: 'Data Analyst',
-  positioning: 'BI · Marketing Analytics · AI Automation',
+  role: 'AI Data Analyst',
+  positioning: 'AI · DATA ANALYTICS · BUSINESS INTELLIGENCE',
   tagline: "Hi, I'm Noor.",
-  heroLine: "I turn marketing & business data into dashboards, insights and AI-powered automation.",
+  heroLine: 'I turn data into decisions, ideas into applications, and technology into meaningful experiences.',
   cta: 'Explore my world',
   secondaryCta: 'See what I build',
-  location: 'Mohali, India',
+  location: 'India',
   education: [
-    { degree: 'MBA in AI for Business', school: 'BITS Pilani', period: 'Oct 2025 – Present' },
-    { degree: 'B.Tech, Biotechnology', school: 'Thapar Institute of Engineering and Technology, Patiala', period: '2020 – 2024' },
+    { degree: 'MBA in AI for Business', school: 'BITS Pilani — Digital Learning' },
+    { degree: 'B.Tech in Biotechnology', school: 'Undergraduate degree' },
   ],
   certifications: [
-    { name: 'Microsoft Certified: Fabric Analytics Engineer Associate', issuer: 'Microsoft', period: 'Jul 2026' },
-    { name: 'Microsoft Certified: Power BI Data Analyst Associate', issuer: 'Microsoft' },
+    { name: 'Microsoft Power BI Data Analyst Associate (PL-300)', issuer: 'Microsoft' },
+    { name: 'Generative AI certification', issuer: 'IBM' },
+    { name: 'Databricks certification / training', issuer: 'Databricks' },
   ],
-  about: `I come from biotech, but I live in data now — the same instinct for
-    finding signal in noise, pointed at marketing dashboards and AI agents
-    instead of petri dishes. Over the last year I've built 15+ BI dashboards,
-    tracked 20+ KPIs across marketing channels, and shipped automations that
-    quietly do the auditing work nobody wants to do by hand.`,
-  stats: [
-    { label: 'Dashboards shipped', value: '15+' },
-    { label: 'KPIs tracked', value: '20+' },
-    { label: 'Stakeholders served', value: '10+' },
-    { label: 'Focus', value: 'Insight → Action' },
-  ],
+  about: 'I am a curious problem solver working at the intersection of business, technology and creativity. With a background in biotechnology, business education in AI and hands-on experience in analytics, I enjoy turning complex information into useful insights and practical applications. I like exploring emerging technology, experimenting with ideas and building things that solve real problems.',
+  stats: [],
 }
 
 export const social = {
   email: 'hnsekhon30@gmail.com',
-  phone: '+91 62397 45171',
-  // TODO: paste your exact LinkedIn profile URL here
   linkedin: 'https://www.linkedin.com/in/harnoorpreet-sekhon',
-  github: 'https://github.com/your-handle',
-  portfolio: 'https://your-domain.example',
+  github: 'https://github.com/hnsekhon30-a11y',
+  portfolio: '',
 }
 
-export const floatingLabels = [
-  'POWER BI', 'SQL', 'MICROSOFT FABRIC', 'GEN AI', 'PYTHON', 'GOOGLE ADS',
-]
-
-export const stickers = [
-  'BUILD', 'ANALYZE', 'AUTOMATE', 'SHIP IT', '01 10 01', 'AI AGENTS',
-]
+export const floatingLabels = ['DATA', 'AI', 'CREATIVITY', 'BUSINESS', 'EXPERIMENTATION']
+export const stickers = ['ALWAYS CURIOUS', 'BUILT WITH AI', 'THINK · BUILD · REPEAT', 'CREATIVE MODE', 'DATA > GUESSWORK']

@@ -75,11 +75,11 @@ export default function ProjectModal({ project, onClose }) {
                 data-cursor="OPEN"
                 className="mt-8 inline-flex items-center gap-1.5 rounded-full bg-coral px-6 py-3 font-body text-sm font-semibold text-ink"
               >
-                View live <ArrowUpRight size={15} />
+                {project.linkLabel || 'View project'} <ArrowUpRight size={15} />
               </a>
             ) : (
               <p className="mt-8 font-body text-xs text-paper/30">
-                Add a live link in src/data/projects.js
+                Project link coming soon.
               </p>
             )}
           </motion.div>
